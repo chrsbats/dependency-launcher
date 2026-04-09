@@ -1,0 +1,22 @@
+{
+  "app_name": "Launcher Cancel Test",
+  "target_exe": "test.exe",
+  "dependencies": [
+    {
+      "id": "fake_dep",
+      "name": "Fake Dependency",
+      "required": true,
+      "check": {
+        "type": "file_exists",
+        "paths": ["dep-ok.txt"]
+      },
+      "prompt": "Fake Dependency is required for this test.\n\nClick No to verify cancellation.",
+      "install": {
+        "type": "local_exe",
+        "path": "fake_installer.exe",
+        "args": [],
+        "wait": true
+      }
+    }
+  ]
+}

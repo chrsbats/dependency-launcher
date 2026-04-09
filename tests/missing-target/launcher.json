@@ -1,0 +1,5 @@
+{
+  "app_name": "Launcher Missing Target Test",
+  "target_exe": "missing.exe",
+  "dependencies": []
+}

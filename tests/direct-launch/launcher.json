@@ -1,0 +1,5 @@
+{
+  "app_name": "Launcher Direct Test",
+  "target_exe": "test.exe",
+  "dependencies": []
+}

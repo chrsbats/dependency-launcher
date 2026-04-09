@@ -1,0 +1,23 @@
+{
+  "app_name": "Launcher Missing Installer Test",
+  "target_exe": "test.exe",
+  "dependencies": [
+    {
+      "id": "fake_dep",
+      "name": "Fake Dependency",
+      "required": true,
+      "check": {
+        "type": "file_exists",
+        "paths": ["dep-ok.txt"]
+      },
+      "prompt": "Fake Dependency is required for this test.\n\nInstall it now?",
+      "install": {
+        "type": "local_exe",
+        "path": "missing_installer.exe",
+        "args": [],
+        "wait": true
+      },
+      "fallback_url": "https://example.com/fake-dependency"
+    }
+  ]
+}

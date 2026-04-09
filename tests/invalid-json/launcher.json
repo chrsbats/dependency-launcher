@@ -1,0 +1,5 @@
+{
+  "app_name": "Launcher Invalid JSON Test",
+  "target_exe": "test.exe",
+  "dependencies": [
+}

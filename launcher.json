@@ -1,0 +1,28 @@
+{
+  "app_name": "Example App",
+  "target_exe": "app.exe",
+  "dependencies": [
+    {
+      "id": "webview2",
+      "name": "Microsoft Edge WebView2 Runtime",
+      "required": true,
+      "check": {
+        "type": "registry_value_exists",
+        "paths": [
+          "HKLM\\SOFTWARE\\WOW6432Node\\Microsoft\\EdgeUpdate\\Clients\\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}\\pv",
+          "HKCU\\Software\\Microsoft\\EdgeUpdate\\Clients\\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}\\pv",
+          "HKLM\\SOFTWARE\\Microsoft\\EdgeUpdate\\Clients\\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}\\pv"
+        ],
+        "invalid_values": ["", "0.0.0.0"]
+      },
+      "prompt": "This app requires Microsoft Edge WebView2 Runtime to run.\n\nInstall it now?",
+      "install": {
+        "type": "local_exe",
+        "path": "MicrosoftEdgeWebView2Setup.exe",
+        "args": ["/silent", "/install"],
+        "wait": true
+      },
+      "fallback_url": "https://developer.microsoft.com/microsoft-edge/webview2/"
+    }
+  ]
+}

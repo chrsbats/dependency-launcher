@@ -1,0 +1,23 @@
+# Nim and Windows build outputs
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+
+# Nim cache
+nimcache/
+.nimcache/
+.nimble/
+
+# Generated test artifacts
+tests/**/dep-ok.txt
+
+# Local packaging directories
+build/
+dist/
+release/
+
+# Local machine-specific helper scripts
+scripts/build-release.cmd
+scripts/prepare-tests.cmd
